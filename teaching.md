@@ -54,7 +54,7 @@ Master in Risk Management, University of Pisa.
 ## Professional training
 
 11/2026–12/2026
-: **Teaching unit UF02**, course for technicians in company safety planning (safety plans, compliance and maintenance programmes, workplace safety training), Itinera. ERA project *Tecniche dei sistemi di sicurezza ambientali e qualità dei processi industriali*, code 321490.
+: **Basic Statistics and Quality Control**, course for technicians in company safety planning, Itinera (ERA project, code 321490). Data collection, descriptive statistics, data presentation and statistical techniques for quality control.
 
 ## Teaching assistance
 
