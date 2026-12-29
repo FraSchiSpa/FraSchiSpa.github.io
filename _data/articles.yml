@@ -76,11 +76,12 @@
   year: 2022
   doi: 10.1007/s10260-021-00563-9
 - title: "Generalised M-Quantile Random-Effects Model for Discrete Response: An Application to the Number of Visits to Physicians"
-  authors: Schirripa Spagnolo, F., Salvati, N., Mauro, V.
+  authors: Schirripa Spagnolo, F., Mauro, V., Salvati, N.
   venue: Biometrical Journal
   ref: 63(4), 859–874
   year: 2021
   doi: 10.1002/bimj.202000180
+  code: https://github.com/FraSchiSpa/G-MQRE
 - title: "The Covid-19 Impact on the Tourism Industry: Short Holidays within National Borders"
   authors: Reitano, A., Fazio, M., Schirripa Spagnolo, F., Karanasios, N.
   venue: Symphonya. Emerging Issues in Management
