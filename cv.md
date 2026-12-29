@@ -22,9 +22,6 @@ description: Appointments, education, projects, talks and service of Francesco S
 2025
 : Associate Professor in Statistics
 
-2023
-: Associate Professor in Economic Statistics
-
 ## Education
 
 2015–2018

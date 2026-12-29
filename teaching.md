@@ -51,6 +51,10 @@ Master in Risk Management, University of Pisa.
 
 "Small Area Estimation" module in the MOOC [Poverty Comparisons and Mapping in the European Union](https://learn.eduopen.org/eduopenv2/course_details.php?courseid=459), developed within the Jean Monnet Chair SAMPIEU (2018–2021, chair holder Monica Pratesi).
 
+## Professional training
+
+Teaching unit UF02 of the course for technicians in company safety planning (safety plans, compliance and maintenance programmes, workplace safety training), for Itinera, within the ERA project *Tecniche dei sistemi di sicurezza ambientali e qualità dei processi industriali* (project code 321490).
+
 ## Teaching assistance
 
 2018/19–2021/22
