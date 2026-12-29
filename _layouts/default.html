@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="band">
+  <div class="wrap bar">
+    <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Main">
+      {% for item in site.data.nav %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+<!--page-->
+{% if page.url == "/" %}{% include hero.html %}{% else %}<div class="band title-band"><div class="wrap"><h1>{{ page.title }}</h1>{% if page.lead %}<p>{{ page.lead }}</p>{% endif %}</div></div>{% endif %}
+<main id="main" class="wrap{% if page.toc %} with-toc{% endif %}">
+{% if page.toc %}<aside><nav class="toc" aria-label="On this page">
+{% assign parts = content | split: '<h2 id="' %}{% for part in parts offset: 1 %}{% assign id = part | split: '"' | first %}{% assign t = part | split: "</h2>" | first | split: ">" | last %}<a href="#{{ id }}">{{ t }}</a>
+{% endfor %}</nav></aside>{% endif %}
+<div class="body">
+{{ content }}
+</div>
+</main>
+{% if page.url == "/" %}{% include selected.html %}{% include personal.html %}{% endif %}
+<!--/page-->
+<footer class="wrap"><span>© {{ site.time | date: "%Y" }} {{ site.title }}</span><span class="links"><a href="https://orcid.org/0000-0002-5014-8041">{% include orcid.svg %}ORCID</a><a href="https://github.com/FraSchiSpa">{% include github.svg %}GitHub</a><a href="mailto:{{ site.email }}">{{ site.email }}</a></span></footer>
+</body>
+</html>

@@ -1,0 +1,12 @@
+title: Francesco Schirripa Spagnolo
+description: Researcher in Statistics at the University of Pisa. M-quantile regression, small area estimation, data integration.
+url: https://fraschispa.github.io
+lang: en
+email: francesco.schirripa@unipi.it
+exclude: [README.md]
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+
+# Instagram user name: when set, a link appears under the photographs.
+instagram: "_fra.schi_"

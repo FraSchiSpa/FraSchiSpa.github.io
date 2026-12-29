@@ -1,0 +1,31 @@
+<figure>
+  {% include fan.svg %}
+  <figcaption>
+    <label id="ctl" hidden>M-quantile level <output id="qv">0.50</output><input id="q" type="range" min="0" max="18" value="9"></label>
+    <span>Simulated data. Each line is a linear M-quantile regression fit.</span>
+  </figcaption>
+</figure>
+<script>
+{
+  const q = document.getElementById('q'), fits = [...document.querySelectorAll('.fits path')];
+  const show = () => {
+    fits.forEach((p, i) => p.classList.toggle('on', i == q.value));
+    document.getElementById('qv').value = fits[q.value].dataset.q;
+    q.setAttribute('aria-valuetext', fits[q.value].dataset.q);
+  };
+  document.getElementById('ctl').hidden = false;
+  let timer;
+  q.addEventListener('input', () => { clearInterval(timer); show(); });
+  show();
+  // Sweep once through the levels when the chart first comes into view.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const seen = new IntersectionObserver(e => {
+      if (!e[0].isIntersecting) return;
+      seen.disconnect();
+      const path = [...Array(10).keys()].map(i => 9 + i).concat([...Array(19).keys()].map(i => 18 - i), [...Array(10).keys()]);
+      timer = setInterval(() => { q.value = path.shift(); show(); if (!path.length) clearInterval(timer); }, 70);
+    }, { threshold: 0.6 });
+    seen.observe(q.closest('figure'));
+  }
+}
+</script>

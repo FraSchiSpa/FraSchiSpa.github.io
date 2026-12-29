@@ -1,0 +1,73 @@
+- title: Partial M-Quantile Regression for Predictive Maintenance
+  authors: Borgoni, R., Fabrizi, E., Salvati, N., Schirripa Spagnolo, F., Zappa, D.
+  venue: "Methodological and Applied Statistics and Demography III: SIS 2024"
+  ref: Springer
+  year: 2025
+  doi: 10.1007/978-3-031-64431-3_42
+- title: Estimating Multidimensional Educational Poverty in Italy Using a Quantile Approach
+  authors: Giusti, C., Schirripa Spagnolo, F.
+  venue: "Methodological and Applied Statistics and Demography I: SIS 2024"
+  ref: 140–145, Springer
+  year: 2025
+  doi: 10.1007/978-3-031-64346-0_24
+- title: Partial Fay-Herriot Model for Small Area Estimation
+  authors: Schirripa Spagnolo, F., Salvati, N., Fabrizi, E.
+  venue: "Methodological and Applied Statistics and Demography II: SIS 2024"
+  ref: 206–212, Springer
+  year: 2025
+  doi: 10.1007/978-3-031-64350-7_36
+- title: Social Big Data to Enhance Small Area Estimates
+  authors: Marchetti, S., Schirripa Spagnolo, F.
+  venue: The Survey Statistician
+  ref: 89, 59–67
+  year: 2024
+- title: Reducing Selection Bias in Non-Probability Sample by Small Area Estimation
+  authors: Pratesi, M., Schirripa Spagnolo, F., Bertarelli, G., Marchetti, S., Scannapieco, M., Salvati, N., Summa, D.
+  venue: "CLADAG 2023: Book of Abstracts and Short Papers"
+  ref: 288–291, Pearson Italia
+  year: 2023
+- title: Small Area Estimation of Monetary Poverty Indicators with Poverty Lines Adjusted Using Local Price Indexes
+  authors: Biggeri, L., Marchetti, S., Giusti, C., Pratesi, M., Schirripa Spagnolo, F., Bertarelli, G.
+  venue: "SEAS-IN: Book of Short Papers. SIS 2023"
+  ref: 383–388, Pearson Italia
+  year: 2023
+- title: Small Area Methodology for Measuring Poverty at a Local Level
+  authors: Pratesi, M., Schirripa Spagnolo, F.
+  venue: Research Handbook on Measuring Poverty and Deprivation
+  ref: 129–140, Edward Elgar
+  year: 2023
+- title: Semiparametric M-Quantile Regression for Modelling Georeferenced Housing Price Data
+  authors: Borgoni, R., Carcagnì, A., Michelangeli, A., Salvati, N., Schirripa Spagnolo, F.
+  venue: Book of Short Papers. SIS 2022
+  ref: 1332–1337, Pearson Italia
+  year: 2022
+- title: "Inference for Big Data Assisted by Small Area Methods: An Application to OBEC (Online-Based Enterprise Characteristics)"
+  authors: Pratesi, M., Schirripa Spagnolo, F., Bertarelli, G., Marchetti, S., Scannapieco, M., Salvati, N., Summa, D.
+  venue: Book of Short Papers. SIS 2022
+  ref: 305–311, Pearson Italia
+  year: 2022
+- title: Small Area Estimation of Agricultural Data in R
+  authors: Bertarelli, G., Schirripa Spagnolo, F., Salvati, N., Pratesi, M.
+  venue: Spatial Econometric Methods in Agricultural Economics Using R
+  ref: Taylor & Francis
+  year: 2021
+- title: Controlling the Bias for M-Quantile Estimators for Small Area
+  authors: Schirripa Spagnolo, F., Bertarelli, G., Chambers, R., Haziza, D., Salvati, N.
+  venue: "Book of Short Papers: SAE 2021 BIG4small"
+  ref: Federico II University Press
+  year: 2021
+- title: "On Bias Correction in Small Area Estimation: An M-Quantile Approach"
+  authors: Bertarelli, G., Schirripa Spagnolo, F., Chambers, R., Haziza, D.
+  venue: Book of Short Papers. SIS 2021
+  ref: 1200–1205, Pearson Italia
+  year: 2021
+- title: Spatial M-Quantile Regression with Covariate Measurement Error
+  authors: Borgoni, R., Carcagnì, A., Michelangeli, A., Salvati, N., Schirripa Spagnolo, F.
+  venue: "New Economic & Statistical Perspectives on Urban and Territorial Themes (NESPUTT 2019)"
+  ref: Libreriauniversitaria.it
+  year: 2020
+- title: Generalized M-Quantile Random Effects Model
+  authors: Schirripa Spagnolo, F., Mauro, V.
+  venue: Book of Short Papers. SIS 2020
+  ref: 1236–1241, Pearson Italia
+  year: 2020

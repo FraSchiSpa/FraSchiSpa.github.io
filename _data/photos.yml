@@ -1,0 +1,38 @@
+# Pictures in assets/photography/: caption and ratio (width divided by height).
+# A picture that is not listed here still appears, without a caption.
+01-nosside-sunrise.jpg:
+  caption: "Sunrise behind the statue of Nosside, Locri"
+  ratio: 0.667
+02-meloria-livorno.jpg:
+  caption: "Sunset at the Meloria shoals, Livorno"
+  ratio: 1.333
+03-nosside-moon.jpg:
+  caption: "Moon and the statue of Nosside, Locri"
+  ratio: 0.750
+04-moon-pisa.jpg:
+  caption: "Moonrise over the Baptistery and the Leaning Tower, Pisa"
+  ratio: 1.250
+05-moon-peccioli.jpg:
+  caption: "Full moon on the bell tower, Peccioli"
+  ratio: 0.667
+06-urban-moon.jpg:
+  caption: "Urban moon"
+  ratio: 1.500
+07-gorgona.jpg:
+  caption: "Sunset behind the island of Gorgona"
+  ratio: 0.800
+08-devils-bridge.jpg:
+  caption: "Devil's Bridge, Borgo a Mozzano"
+  ratio: 1.500
+09-berlin.jpg:
+  caption: "Snow in front of the cathedral, Berlin"
+  ratio: 0.800
+10-blades-of-light.jpg:
+  caption: "Blades of light"
+  ratio: 1.500
+11-napoli.jpg:
+  caption: "Street scene, Naples"
+  ratio: 0.800
+12-sacred-lights.jpg:
+  caption: "Sacred lights"
+  ratio: 1.500

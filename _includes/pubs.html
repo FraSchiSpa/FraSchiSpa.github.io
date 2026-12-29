@@ -1,0 +1,10 @@
+<ol class="pubs">
+{% assign last = "" %}{% for p in include.items %}{% assign y = p.year | default: p.status | append: "" %}<li{% if y != last %} class="new"{% endif %}>
+  <span class="year">{% if y != last %}{{ y }}{% endif %}</span>
+  <div>
+  <span class="title">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>
+  <span class="authors">{{ p.authors | replace: "Schirripa Spagnolo, F.", "<b>Schirripa Spagnolo, F.</b>" }}</span>
+  {% if p.venue or p.code %}<span class="venue">{% if p.venue %}<i>{{ p.venue }}</i>{% if p.ref %}, {{ p.ref }}{% endif %}{% endif %}{% if p.code %} <a class="tag" href="{{ p.code }}" aria-label="Code for: {{ p.title | escape }}">{% if p.code contains "osf.io" %}{% include osf.svg %}{% else %}{% include github.svg %}{% endif %}Code</a>{% endif %}</span>{% endif %}
+  </div>
+</li>
+{% assign last = y %}{% endfor %}</ol>

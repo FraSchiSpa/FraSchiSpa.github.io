@@ -1,0 +1,14 @@
+{% assign photo = site.static_files | where: "path", "/assets/photo.jpg" | first %}{% assign logo = site.static_files | where: "basename", "unipi-logo" | first %}
+<section class="band hero">
+<div class="wrap">
+  <div class="who">
+    <h1>{{ site.title }}</h1>
+    <div class="role">
+      <p>Researcher in Statistics<br>Department of Economics and Management<br><a href="https://www.unipi.it/en/about-us/organisation/people/francesco-schirripa-spagnolo-136312-en">University of Pisa</a></p>
+      {% if logo %}<a class="logo" href="https://www.unipi.it/en/"><img src="{{ logo.path | relative_url }}" alt="University of Pisa"></a>{% endif %}
+    </div>
+    <blockquote>The average is only part of the story.</blockquote>
+  </div>
+</div>
+{% if photo %}<img class="photo" src="{{ '/assets/photo.jpg' | relative_url }}" width="1200" height="1200" alt="Portrait of {{ site.title }}">{% endif %}
+</section>

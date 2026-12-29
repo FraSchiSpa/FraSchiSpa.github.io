@@ -1,0 +1,107 @@
+# Newest first. Articles with a `selected:` sentence appear on the home page (three fit best).
+# Fields: title, authors, venue, ref (volume, issue, pages), year, doi, code (GitHub or OSF link), selected
+- title: Bias Control for M-Quantile-Based Small Area Estimators
+  authors: Schirripa Spagnolo, F., Salvati, N., Bertarelli, G., Haziza, D., Chambers, R.
+  venue: Journal of the American Statistical Association
+  ref: 121(554), 1671–1682
+  year: 2026
+  doi: 10.1080/01621459.2025.2587316
+  code: https://osf.io/zm83g/overview?view_only=42c508fb7af045fbb666ee7ab6fb4731
+  selected: A few extreme values can distort estimates for small areas. We correct the bias they leave in M-quantile estimators, with an application to income and unemployment in Italian local labour markets.
+- title: Small Area Estimation Using Spatio-Temporal M-Quantile Models
+  authors: Bugallo, M., Morales, D., Salvati, N., Schirripa Spagnolo, F.
+  venue: "Journal of the Royal Statistical Society: Series A"
+  year: 2026
+  doi: 10.1093/jrsssa/qnag055
+  code: https://github.com/mbugallo/STMQmodels
+- title: Bias Adjustment for Mean Squared Error Estimation in M-Quantile Models for Small Area Estimation
+  authors: Bugallo, M., Morales, D., Salvati, N., Schirripa Spagnolo, F.
+  venue: International Statistical Review
+  year: 2026
+  doi: 10.1111/insr.70029
+  selected: An estimate is only useful if we know how far to trust it. We adjust for bias when estimating the mean squared error of M-quantile predictors for small areas.
+- title: Temporal M-Quantile Models and Robust Bias-Corrected Small Area Predictors
+  authors: Bugallo, M., Morales, D., Salvati, N., Schirripa Spagnolo, F.
+  venue: Journal of Survey Statistics and Methodology
+  ref: 14(3), 749–782
+  year: 2026
+  doi: 10.1093/jssam/smaf007
+  code: https://github.com/mbugallo/TWMQmodels
+- title: M-Quantile Regression for Zero-Inflated Data and Applications to Small Area Estimation
+  authors: Bugallo, M., Morales, D., Salvati, N., Schirripa Spagnolo, F.
+  venue: Econometrics and Statistics
+  year: 2025
+  doi: 10.1016/j.ecosta.2025.07.003
+- title: Quantile Regression Approach to Analyze Gender Disparities in STEM University Credit Distribution
+  authors: De Santis, R., D'Agostino, A., Salvati, N., Schirripa Spagnolo, F.
+  venue: Annals of Operations Research
+  ref: 363, 1479–1499
+  year: 2025
+  doi: 10.1007/s10479-025-06694-6
+- title: A Quantile Approach for Measuring Multidimensional Educational Poverty in Italy
+  authors: Giusti, C., Schirripa Spagnolo, F.
+  venue: Social Indicators Research
+  ref: 179(1), 29–45
+  year: 2025
+  doi: 10.1007/s11205-025-03607-9
+- title: "Inference for Big Data Assisted by Small Area Methods: An Application on Sustainable Development Goals Sensitivity of Enterprises in Italy"
+  authors: Schirripa Spagnolo, F., Bertarelli, G., Summa, D., Scannapieco, M., Pratesi, M., Marchetti, S., Salvati, N.
+  venue: "Journal of the Royal Statistical Society: Series A"
+  ref: 188(1), 27–45
+  year: 2024
+  doi: 10.1093/jrsssa/qnae115
+  selected: Data scraped from the web are plentiful but not a random sample. We combine them with survey data and small area methods to reduce selection bias, with an application to enterprises and the Sustainable Development Goals in Italy.
+- title: "The Impact of Local Cost-of-Living Differences on Relative Poverty Incidence: An Application Using Retail Scanner Data and Small Area Estimation Models"
+  authors: Marchetti, S., Giusti, C., Schirripa Spagnolo, F., Bertarelli, G., Biggeri, L.
+  venue: Statistical Methods & Applications
+  ref: 33, 1117–1143
+  year: 2024
+  doi: 10.1007/s10260-023-00742-w
+- title: "Semiparametric M-Quantile Regression with Measurement Error in Spatial Covariates: An Application to Housing Price Modelling"
+  authors: Borgoni, R., Schirripa Spagnolo, F., Michelangeli, A., Salvati, N., Carcagnì, A.
+  venue: "Journal of the Royal Statistical Society: Series C"
+  ref: 73(1), 82–103
+  year: 2024
+  doi: 10.1093/jrsssc/qlad086
+- title: A Spatial Semiparametric M-Quantile Regression for Hedonic Price Modelling
+  authors: Schirripa Spagnolo, F., Borgoni, R., Carcagnì, A., Michelangeli, A., Salvati, N.
+  venue: AStA Advances in Statistical Analysis
+  ref: 108, 159–183
+  year: 2024
+  doi: 10.1007/s10182-023-00476-w
+- title: "Studying the Relationship Between Anxiety and School Achievement: Evidence from PISA Data"
+  authors: D'Agostino, A., Schirripa Spagnolo, F., Salvati, N.
+  venue: Statistical Methods & Applications
+  ref: 31, 1–20
+  year: 2022
+  doi: 10.1007/s10260-021-00563-9
+- title: "Generalised M-Quantile Random-Effects Model for Discrete Response: An Application to the Number of Visits to Physicians"
+  authors: Schirripa Spagnolo, F., Salvati, N., Mauro, V.
+  venue: Biometrical Journal
+  ref: 63(4), 859–874
+  year: 2021
+  doi: 10.1002/bimj.202000180
+- title: "The Covid-19 Impact on the Tourism Industry: Short Holidays within National Borders"
+  authors: Reitano, A., Fazio, M., Schirripa Spagnolo, F., Karanasio, N.
+  venue: Symphonya. Emerging Issues in Management
+  ref: 2, 85–98
+  year: 2021
+  doi: 10.4468/2021.2.08reitano.fazio.schirripa.karanasios
+- title: "The Use of Sampling Weights in M-Quantile Random-Effects Regression: An Application to Programme for International Student Assessment Mathematics Scores"
+  authors: Schirripa Spagnolo, F., Salvati, N., D'Agostino, A., Nicaise, I.
+  venue: "Journal of the Royal Statistical Society: Series C"
+  ref: 69(4), 991–1012
+  year: 2020
+  doi: 10.1111/rssc.12418
+  code: https://github.com/FraSchiSpa/W-MQRE
+- title: Measuring Differences in Economic Standard of Living Between Immigrant Communities in Italy
+  authors: Schirripa Spagnolo, F., D'Agostino, A., Salvati, N.
+  venue: Quality & Quantity
+  ref: 52, 1643–1667
+  year: 2018
+  doi: 10.1007/s11135-017-0542-3
+- title: "Relazioni sociali e qualità ambientale: due determinanti dell'esclusione sociale dei bambini in Italia"
+  authors: Grilli, G., Schirripa Spagnolo, F.
+  venue: Rassegna Economica
+  ref: 2/2015
+  year: 2015

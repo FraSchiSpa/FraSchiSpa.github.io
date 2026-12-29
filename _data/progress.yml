@@ -1,0 +1,19 @@
+- title: A Robust Spatio-Temporal Framework for Binary Air-Quality Risk Indicators
+  authors: Bugallo, M., Morales, D., Salvati, N., Schirripa Spagnolo, F.
+  status: Under review
+- title: A Spatially Geographically Weighted Fay-Herriot Model for Small Area Estimation
+  authors: Schirripa Spagnolo, F., Salvati, N., Giusti, C., Moretti, A.
+  status: Under review
+  code: https://github.com/FraSchiSpa/GWRFH
+- title: Small Area Estimation with Mixed Effects Partial Least Square
+  authors: Schirripa Spagnolo, F., Salvati, N., Fabrizi, E.
+  status: In preparation
+- title: Partial M-Quantile Regression for Predictive Maintenance
+  authors: Schirripa Spagnolo, F., Borgoni, R., Zappa, D., Salvati, N., Fabrizi, E.
+  status: In preparation
+- title: Causal Inference in Small Area Estimation
+  authors: Schirripa Spagnolo, F., Salvati, N., Moretti, A., Giusti, C., Pacini, B.
+  status: In preparation
+- title: "Small Area Estimation with Non-Probability Survey Samples: A Doubly Robust Approach"
+  authors: Schirripa Spagnolo, F., Giusti, C., Pratesi, M., Salvati, N., D'Agostino, A.
+  status: In preparation

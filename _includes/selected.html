@@ -1,0 +1,13 @@
+<section class="selected">
+<div class="wrap">
+<h2>Selected work</h2>
+<div class="cards">
+{% for p in site.data.articles %}{% if p.selected %}<article>
+  <p class="venue"><i>{{ p.venue }}</i>, {{ p.year }}</p>
+  <h3><a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a></h3>
+  <p>{{ p.selected }}</p>
+</article>
+{% endif %}{% endfor %}</div>
+<p class="all"><a href="{{ '/research.html' | relative_url }}">All publications</a></p>
+</div>
+</section>
